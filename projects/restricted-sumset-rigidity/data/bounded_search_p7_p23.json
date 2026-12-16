@@ -1,0 +1,205 @@
+{
+  "scope": "p in {7,11,13,17,19,23}; k>=5; 3<=h<=floor(k/2); h(k-h)+1<p; h=2 omitted because the inverse case is known",
+  "records": [
+    {
+      "p": 11,
+      "k": 6,
+      "h": 3,
+      "dsh_bound": 10,
+      "normalized_sets_checked": 126,
+      "normalized_extremizers": 21,
+      "affine_extremal_classes": 2,
+      "non_ap_classes": 1,
+      "non_ap_representatives": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "p": 13,
+      "k": 6,
+      "h": 3,
+      "dsh_bound": 10,
+      "normalized_sets_checked": 330,
+      "normalized_extremizers": 15,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 17,
+      "k": 6,
+      "h": 3,
+      "dsh_bound": 10,
+      "normalized_sets_checked": 1365,
+      "normalized_extremizers": 15,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 17,
+      "k": 7,
+      "h": 3,
+      "dsh_bound": 13,
+      "normalized_sets_checked": 3003,
+      "normalized_extremizers": 21,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 17,
+      "k": 8,
+      "h": 3,
+      "dsh_bound": 16,
+      "normalized_sets_checked": 5005,
+      "normalized_extremizers": 35,
+      "affine_extremal_classes": 2,
+      "non_ap_classes": 1,
+      "non_ap_representatives": [
+        [
+          0,
+          1,
+          2,
+          4,
+          10,
+          12,
+          13,
+          14
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "k": 6,
+      "h": 3,
+      "dsh_bound": 10,
+      "normalized_sets_checked": 2380,
+      "normalized_extremizers": 15,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 19,
+      "k": 7,
+      "h": 3,
+      "dsh_bound": 13,
+      "normalized_sets_checked": 6188,
+      "normalized_extremizers": 21,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 19,
+      "k": 8,
+      "h": 3,
+      "dsh_bound": 16,
+      "normalized_sets_checked": 12376,
+      "normalized_extremizers": 28,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 19,
+      "k": 8,
+      "h": 4,
+      "dsh_bound": 17,
+      "normalized_sets_checked": 12376,
+      "normalized_extremizers": 28,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 6,
+      "h": 3,
+      "dsh_bound": 10,
+      "normalized_sets_checked": 5985,
+      "normalized_extremizers": 15,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 7,
+      "h": 3,
+      "dsh_bound": 13,
+      "normalized_sets_checked": 20349,
+      "normalized_extremizers": 21,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 8,
+      "h": 3,
+      "dsh_bound": 16,
+      "normalized_sets_checked": 54264,
+      "normalized_extremizers": 28,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 8,
+      "h": 4,
+      "dsh_bound": 17,
+      "normalized_sets_checked": 54264,
+      "normalized_extremizers": 28,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 9,
+      "h": 3,
+      "dsh_bound": 19,
+      "normalized_sets_checked": 116280,
+      "normalized_extremizers": 36,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 9,
+      "h": 4,
+      "dsh_bound": 21,
+      "normalized_sets_checked": 116280,
+      "normalized_extremizers": 36,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    },
+    {
+      "p": 23,
+      "k": 10,
+      "h": 3,
+      "dsh_bound": 22,
+      "normalized_sets_checked": 203490,
+      "normalized_extremizers": 45,
+      "affine_extremal_classes": 1,
+      "non_ap_classes": 0,
+      "non_ap_representatives": []
+    }
+  ],
+  "total_parameter_triples": 16,
+  "total_normalized_candidates": 614061,
+  "total_affine_classes": 18,
+  "total_non_ap_classes": 2
+}
