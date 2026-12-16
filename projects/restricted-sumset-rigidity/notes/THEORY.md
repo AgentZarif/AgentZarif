@@ -171,3 +171,54 @@ Immediate subproblems:
 4. Compare higher-fold equality with the newer inverse theory for two-set restricted sums, without conflating the two problems.
 
 No general theorem beyond the propositions above and the finite exhaustive results is claimed at this stage.
+
+
+## 7. A quadratic-residue mechanism in both computed exceptions
+
+The two non-progression examples have a common structure that is not apparent from their initial representatives. Let (Q_p) denote the nonzero quadratic residues in (mathbb F_p).
+
+For (p=17),
+[
+Q_{17}=\{1,2,4,8,9,13,15,16\},qquad
+A=7+3Q_{17}.
+]
+Direct exact enumeration gives
+[
+3^{\wedge}Q_{17}=\mathbb F_{17}^{\times}.
+]
+Affine invariance therefore gives
+[
+\Sigma_3(A)=21+3\mathbb F_{17}^{\times}
+=\mathbb F_{17}\setminus\{4\}.
+]
+The DSH bound is (3(8-3)+1=16), so this is extremal.
+
+For (p=11),
+[
+Q_{11}=\{1,3,4,5,9\},qquad A=\{5\}\cup(5+2Q_{11}).
+]
+Exact enumeration gives
+[
+2^{\wedge}Q_{11}=3^{\wedge}Q_{11}
+=\mathbb F_{11}^{\times}.
+]
+Every three-element subset of A either contains the centre 5 and two elements of (5+2Q_{11}), or contains three elements of (5+2Q_{11}). Consequently
+[
+\Sigma_3(A)
+=(15+2(2^{\wedge}Q_{11}))
+\cup(15+2(3^{\wedge}Q_{11}))
+=15+2\mathbb F_{11}^{\times}
+=\mathbb F_{11}\setminus\{4\}.
+]
+The DSH bound is (3(6-3)+1=10).
+
+### Exact affine stabilizers
+
+For both examples, exhaustive checking of every (u\in\mathbb F_p^\times) and (v\in\mathbb F_p) gives
+[
+\operatorname{Stab}_{\operatorname{AGL}(1,p)}(A)
+=\{x\mapsto ux+(1-u)c:u\in Q_p\},
+]
+where c=7 for p=17 and c=5 for p=11. The stabilizer orders are 8 and 5 respectively, exactly ((p-1)/2). Thus the multiplier groups are the full nonzero quadratic-residue subgroups.
+
+This observation explains the two extremizers by a small multiplicative subgroup whose restricted sums cover all nonzero field elements. It is not yet a general theorem: both cases are finite and small. The next question is whether highly symmetric non-progression extremizers in larger prime fields can be organized through cosets of multiplicative subgroups (H\leq\mathbb F_p^\times) satisfying (h^{\wedge}H=\mathbb F_p^\times), or related unions with a fixed centre.
