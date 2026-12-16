@@ -49,3 +49,21 @@ The two explicit examples were independently checked by a second script that lis
     PYTHONPATH=src python scripts/write_exception_certificates.py
 
 The code uses no third-party packages and no floating-point operations. This is exhaustive **only within the declared finite range**; it proves nothing about unsearched primes or parameter values.
+
+
+## Quadratic-residue structure check
+
+The two exceptional representatives are not arbitrary isolated patterns.
+
+- For p=11, Q={1,3,4,5,9}, A={5} union (5+2Q), and both 2^wedge Q and 3^wedge Q equal F_11^*.
+- For p=17, Q={1,2,4,8,9,13,15,16}, A=7+3Q, and 3^wedge Q equals F_17^*.
+
+In each case all affine maps were checked. The stabilizer is exactly the set of maps x -> ux+(1-u)c with u in Q and c the displayed centre, so its order is (p-1)/2. These identities imply that the h-fold sumset of A is the whole field except hc=4.
+
+Run:
+
+    PYTHONPATH=src python scripts/analyze_subgroup_structure.py
+
+The results and complete stabilizer lists are stored in data/quadratic_residue_structure.json. This is a structural explanation of the two finite examples, not a theorem that all non-progression extremizers have this form.
+
+The committed bounded-search JSON records per-parameter counts and the exceptional representatives. Running run_small_search.py regenerates the full affine-class output, including each extremal representative.
