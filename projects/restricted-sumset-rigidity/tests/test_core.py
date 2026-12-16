@@ -96,10 +96,6 @@ class ExceptionalExtremizerTests(unittest.TestCase):
         self.assertEqual(result["non_ap_classes"], 1)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class QuadraticResidueStructureTests(unittest.TestCase):
     def test_quadratic_residue_subgroups(self):
         self.assertEqual(quadratic_residues(11), frozenset({1, 3, 4, 5, 9}))
@@ -130,3 +126,6 @@ class QuadraticResidueStructureTests(unittest.TestCase):
             stabilizer = affine_stabilizer(A, p)
             self.assertEqual({u for u, _ in stabilizer}, set(quadratic_residues(p)))
             self.assertEqual(len(stabilizer), (p - 1) // 2)
+
+if __name__ == "__main__":
+    unittest.main()
