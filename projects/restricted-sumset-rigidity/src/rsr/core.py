@@ -159,3 +159,51 @@ def enumerate_extremal_affine_classes(p: int, k: int, h: int) -> dict:
         "non_ap_classes": len(non_ap),
         "classes": ordered_classes,
     }
+
+
+def affine_stabilizer(A: Iterable[int], p: int) -> tuple[tuple[int, int], ...]:
+    """Return every (u,v) in AGL(1,p) satisfying uA+v=A."""
+    A = normalize_set(A, p)
+    target = set(A)
+    return tuple(
+        (u, v)
+        for u in range(1, p)
+        for v in range(p)
+        if {(u * x + v) % p for x in A} == target
+    )
+
+
+def quadratic_residues(p: int) -> frozenset[int]:
+    """Return the nonzero quadratic residues in the prime field F_p."""
+    if not is_prime(p):
+        raise RSRInputError("p must be prime")
+    return frozenset((x * x) % p for x in range(1, p))
+
+
+def quadratic_residue_decomposition(A: Iterable[int], p: int) -> dict | None:
+    """Find A=c+dQ or A={c} union (c+dQ), for nonzero squares Q.
+
+    This exact pattern detector is a finite-search aid, not a general
+    classification theorem. The returned center and scale are witnesses.
+    """
+    A = normalize_set(A, p)
+    target = set(A)
+    Q = quadratic_residues(p)
+    for center in range(p):
+        for scale in range(1, p):
+            orbit = {(center + scale * q) % p for q in Q}
+            if target == orbit:
+                kind = "quadratic-residue-coset"
+            elif target == orbit | {center}:
+                kind = "center-plus-quadratic-residue-coset"
+            else:
+                continue
+            return {
+                "type": kind,
+                "center": center,
+                "scale": scale,
+                "quadratic_residues": sorted(Q),
+                "orbit": sorted(orbit),
+                "stabilizer": [list(pair) for pair in affine_stabilizer(A, p)],
+            }
+    return None
