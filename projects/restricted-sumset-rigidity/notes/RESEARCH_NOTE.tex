@@ -34,6 +34,42 @@ Every h-sum is ha+d times an h-subset index sum. The index sums fill h(k-h)+1 co
 \end{proof}
 \section{Finite examples}
 For p=17, A={0,1,2,4,10,12,13,14}, and h=3, exact enumeration gives Sigma_3(A)=F_17 minus {4}. Thus the size is 16=3(8-3)+1, while exhaustive testing of all 17*16 start/step pairs shows A is not an affine arithmetic progression. For p=11, A={0,1,2,4,5,7} similarly has Sigma_3(A)=F_11 minus {4} and size 10=3(6-3)+1.
+\section{A quadratic-residue explanation of the examples}
+Let $Q_p$ be the nonzero quadratic residues in $\mathbb F_p$.
+
+For $p=17$,
+\[
+Q_{17}=\{1,2,4,8,9,13,15,16\},\qquad A=7+3Q_{17}.
+\]
+Direct enumeration gives $3^{\wedge}Q_{17}=\mathbb F_{17}^{\times}$. Hence
+\[
+\Sigma_3(A)=21+3\mathbb F_{17}^{\times}
+=\mathbb F_{17}\setminus\{4\}.
+\]
+
+For $p=11$,
+\[
+Q_{11}=\{1,3,4,5,9\},\qquad
+A=\{5\}\cup(5+2Q_{11}).
+\]
+Direct enumeration gives
+$2^{\wedge}Q_{11}=3^{\wedge}Q_{11}=\mathbb F_{11}^{\times}$.
+A triple from $A$ either contains the centre 5 and two elements of
+$5+2Q_{11}$, or contains three elements of that coset. Therefore
+\[
+\Sigma_3(A)
+=(15+2(2^{\wedge}Q_{11}))
+\cup(15+2(3^{\wedge}Q_{11}))
+=\mathbb F_{11}\setminus\{4\}.
+\]
+Checking every affine map shows that the stabilizer in both examples is
+\[
+\{x\mapsto ux+(1-u)c:u\in Q_p\},
+\]
+where $c=7$ for $p=17$ and $c=5$ for $p=11$. Its order is $(p-1)/2$.
+This explains the finite examples through quadratic-residue symmetry;
+it is not a general classification theorem.
+
 \section{Research problem}
 Classify affine-equivalence classes of extremizers for 3<=h<=k-3 in the non-saturated range h(k-h)+1<p. The finite search in COMPUTATION.md found two non-progression classes in the tested small-prime range. These examples are not claimed to be new; the structural classification remains the research target.
 \end{document}
