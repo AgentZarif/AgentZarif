@@ -1,0 +1,818 @@
+[
+  {
+    "p": 11,
+    "A": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+    ],
+    "k": 6,
+    "h": 3,
+    "dsh_bound": 10,
+    "is_affine_arithmetic_progression": false,
+    "affine_progression_candidates_checked": 110,
+    "attained_residues": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "missing_residues": [
+      4
+    ],
+    "one_witness_per_attained_residue": {
+      "0": [
+        0,
+        4,
+        7
+      ],
+      "1": [
+        0,
+        5,
+        7
+      ],
+      "2": [
+        1,
+        5,
+        7
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ],
+      "5": [
+        0,
+        1,
+        4
+      ],
+      "6": [
+        0,
+        1,
+        5
+      ],
+      "7": [
+        0,
+        2,
+        5
+      ],
+      "8": [
+        0,
+        1,
+        7
+      ],
+      "9": [
+        0,
+        2,
+        7
+      ],
+      "10": [
+        1,
+        2,
+        7
+      ]
+    },
+    "all_distinct_subsets_and_sums": [
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "sum_mod_p": 3
+      },
+      {
+        "subset": [
+          0,
+          1,
+          4
+        ],
+        "sum_mod_p": 5
+      },
+      {
+        "subset": [
+          0,
+          1,
+          5
+        ],
+        "sum_mod_p": 6
+      },
+      {
+        "subset": [
+          0,
+          1,
+          7
+        ],
+        "sum_mod_p": 8
+      },
+      {
+        "subset": [
+          0,
+          2,
+          4
+        ],
+        "sum_mod_p": 6
+      },
+      {
+        "subset": [
+          0,
+          2,
+          5
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          0,
+          2,
+          7
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          0,
+          4,
+          5
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          0,
+          4,
+          7
+        ],
+        "sum_mod_p": 0
+      },
+      {
+        "subset": [
+          0,
+          5,
+          7
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          1,
+          2,
+          4
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          1,
+          2,
+          5
+        ],
+        "sum_mod_p": 8
+      },
+      {
+        "subset": [
+          1,
+          2,
+          7
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          1,
+          4,
+          5
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          1,
+          4,
+          7
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          1,
+          5,
+          7
+        ],
+        "sum_mod_p": 2
+      },
+      {
+        "subset": [
+          2,
+          4,
+          5
+        ],
+        "sum_mod_p": 0
+      },
+      {
+        "subset": [
+          2,
+          4,
+          7
+        ],
+        "sum_mod_p": 2
+      },
+      {
+        "subset": [
+          2,
+          5,
+          7
+        ],
+        "sum_mod_p": 3
+      },
+      {
+        "subset": [
+          4,
+          5,
+          7
+        ],
+        "sum_mod_p": 5
+      }
+    ]
+  },
+  {
+    "p": 17,
+    "A": [
+      0,
+      1,
+      2,
+      4,
+      10,
+      12,
+      13,
+      14
+    ],
+    "k": 8,
+    "h": 3,
+    "dsh_bound": 16,
+    "is_affine_arithmetic_progression": false,
+    "affine_progression_candidates_checked": 272,
+    "attained_residues": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "missing_residues": [
+      4
+    ],
+    "one_witness_per_attained_residue": {
+      "0": [
+        0,
+        4,
+        13
+      ],
+      "1": [
+        0,
+        4,
+        14
+      ],
+      "2": [
+        1,
+        4,
+        14
+      ],
+      "3": [
+        0,
+        1,
+        2
+      ],
+      "5": [
+        0,
+        1,
+        4
+      ],
+      "6": [
+        0,
+        2,
+        4
+      ],
+      "7": [
+        0,
+        10,
+        14
+      ],
+      "8": [
+        0,
+        12,
+        13
+      ],
+      "9": [
+        0,
+        12,
+        14
+      ],
+      "10": [
+        0,
+        13,
+        14
+      ],
+      "11": [
+        0,
+        1,
+        10
+      ],
+      "12": [
+        0,
+        2,
+        10
+      ],
+      "13": [
+        0,
+        1,
+        12
+      ],
+      "14": [
+        0,
+        1,
+        13
+      ],
+      "15": [
+        0,
+        1,
+        14
+      ],
+      "16": [
+        0,
+        2,
+        14
+      ]
+    },
+    "all_distinct_subsets_and_sums": [
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "sum_mod_p": 3
+      },
+      {
+        "subset": [
+          0,
+          1,
+          4
+        ],
+        "sum_mod_p": 5
+      },
+      {
+        "subset": [
+          0,
+          1,
+          10
+        ],
+        "sum_mod_p": 11
+      },
+      {
+        "subset": [
+          0,
+          1,
+          12
+        ],
+        "sum_mod_p": 13
+      },
+      {
+        "subset": [
+          0,
+          1,
+          13
+        ],
+        "sum_mod_p": 14
+      },
+      {
+        "subset": [
+          0,
+          1,
+          14
+        ],
+        "sum_mod_p": 15
+      },
+      {
+        "subset": [
+          0,
+          2,
+          4
+        ],
+        "sum_mod_p": 6
+      },
+      {
+        "subset": [
+          0,
+          2,
+          10
+        ],
+        "sum_mod_p": 12
+      },
+      {
+        "subset": [
+          0,
+          2,
+          12
+        ],
+        "sum_mod_p": 14
+      },
+      {
+        "subset": [
+          0,
+          2,
+          13
+        ],
+        "sum_mod_p": 15
+      },
+      {
+        "subset": [
+          0,
+          2,
+          14
+        ],
+        "sum_mod_p": 16
+      },
+      {
+        "subset": [
+          0,
+          4,
+          10
+        ],
+        "sum_mod_p": 14
+      },
+      {
+        "subset": [
+          0,
+          4,
+          12
+        ],
+        "sum_mod_p": 16
+      },
+      {
+        "subset": [
+          0,
+          4,
+          13
+        ],
+        "sum_mod_p": 0
+      },
+      {
+        "subset": [
+          0,
+          4,
+          14
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          0,
+          10,
+          12
+        ],
+        "sum_mod_p": 5
+      },
+      {
+        "subset": [
+          0,
+          10,
+          13
+        ],
+        "sum_mod_p": 6
+      },
+      {
+        "subset": [
+          0,
+          10,
+          14
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          0,
+          12,
+          13
+        ],
+        "sum_mod_p": 8
+      },
+      {
+        "subset": [
+          0,
+          12,
+          14
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          0,
+          13,
+          14
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          1,
+          2,
+          4
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          1,
+          2,
+          10
+        ],
+        "sum_mod_p": 13
+      },
+      {
+        "subset": [
+          1,
+          2,
+          12
+        ],
+        "sum_mod_p": 15
+      },
+      {
+        "subset": [
+          1,
+          2,
+          13
+        ],
+        "sum_mod_p": 16
+      },
+      {
+        "subset": [
+          1,
+          2,
+          14
+        ],
+        "sum_mod_p": 0
+      },
+      {
+        "subset": [
+          1,
+          4,
+          10
+        ],
+        "sum_mod_p": 15
+      },
+      {
+        "subset": [
+          1,
+          4,
+          12
+        ],
+        "sum_mod_p": 0
+      },
+      {
+        "subset": [
+          1,
+          4,
+          13
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          1,
+          4,
+          14
+        ],
+        "sum_mod_p": 2
+      },
+      {
+        "subset": [
+          1,
+          10,
+          12
+        ],
+        "sum_mod_p": 6
+      },
+      {
+        "subset": [
+          1,
+          10,
+          13
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          1,
+          10,
+          14
+        ],
+        "sum_mod_p": 8
+      },
+      {
+        "subset": [
+          1,
+          12,
+          13
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          1,
+          12,
+          14
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          1,
+          13,
+          14
+        ],
+        "sum_mod_p": 11
+      },
+      {
+        "subset": [
+          2,
+          4,
+          10
+        ],
+        "sum_mod_p": 16
+      },
+      {
+        "subset": [
+          2,
+          4,
+          12
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          2,
+          4,
+          13
+        ],
+        "sum_mod_p": 2
+      },
+      {
+        "subset": [
+          2,
+          4,
+          14
+        ],
+        "sum_mod_p": 3
+      },
+      {
+        "subset": [
+          2,
+          10,
+          12
+        ],
+        "sum_mod_p": 7
+      },
+      {
+        "subset": [
+          2,
+          10,
+          13
+        ],
+        "sum_mod_p": 8
+      },
+      {
+        "subset": [
+          2,
+          10,
+          14
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          2,
+          12,
+          13
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          2,
+          12,
+          14
+        ],
+        "sum_mod_p": 11
+      },
+      {
+        "subset": [
+          2,
+          13,
+          14
+        ],
+        "sum_mod_p": 12
+      },
+      {
+        "subset": [
+          4,
+          10,
+          12
+        ],
+        "sum_mod_p": 9
+      },
+      {
+        "subset": [
+          4,
+          10,
+          13
+        ],
+        "sum_mod_p": 10
+      },
+      {
+        "subset": [
+          4,
+          10,
+          14
+        ],
+        "sum_mod_p": 11
+      },
+      {
+        "subset": [
+          4,
+          12,
+          13
+        ],
+        "sum_mod_p": 12
+      },
+      {
+        "subset": [
+          4,
+          12,
+          14
+        ],
+        "sum_mod_p": 13
+      },
+      {
+        "subset": [
+          4,
+          13,
+          14
+        ],
+        "sum_mod_p": 14
+      },
+      {
+        "subset": [
+          10,
+          12,
+          13
+        ],
+        "sum_mod_p": 1
+      },
+      {
+        "subset": [
+          10,
+          12,
+          14
+        ],
+        "sum_mod_p": 2
+      },
+      {
+        "subset": [
+          10,
+          13,
+          14
+        ],
+        "sum_mod_p": 3
+      },
+      {
+        "subset": [
+          12,
+          13,
+          14
+        ],
+        "sum_mod_p": 5
+      }
+    ]
+  }
+]
