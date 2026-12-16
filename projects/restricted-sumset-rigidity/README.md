@@ -78,3 +78,28 @@ The full search is intentionally bounded to small primes. It is an exhaustive fi
 ## Research honesty
 
 The Dias da Silva–Hamidoune bound and the classical inverse results cited here are prior work. A computational example is not a new theorem by itself. Any future claim of novelty must follow a broader literature review and a proof that the proposed statement is not already known.
+
+
+## A structural pattern behind the two exceptions
+
+A further exact check reveals that both non-progression examples are controlled by the multiplicative subgroup of nonzero quadratic residues.
+
+For (p=17), if (Q={1,2,4,8,9,13,15,16}), then
+[
+A=7+3Q,qquad 3^{\wedge}Q=\mathbb F_{17}^{\times},
+]
+so (Sigma_3(A)=21+3\mathbb F_{17}^{\times}=\mathbb F_{17}\setminus\{4}).
+
+For (p=11), with (Q={1,3,4,5,9}),
+[
+A=\{5\}\cup(5+2Q),quad
+2^{\wedge}Q=3^{\wedge}Q=\mathbb F_{11}^{\times}.
+]
+Splitting triples according to whether they contain the centre 5 gives
+[
+Sigma_3(A)=15+2\mathbb F_{11}^{\times}
+=\mathbb F_{11}\setminus\{4}.
+]
+In both cases the full affine stabilizer has multiplier group (Q), and its order is ((p-1)/2). These are exact finite identities and are a promising structural lead, not a general classification theorem.
+
+Run `PYTHONPATH=src python scripts/analyze_subgroup_structure.py` to reproduce the checks. Results are stored in `data/quadratic_residue_structure.json`.
