@@ -18,9 +18,9 @@ A seeded differential check compared exact Sturm counts to NumPy `eigvalsh` for 
 
 This is a sanity check, not a proof. The exact Sturm theorem is the basis of the certificates; NumPy was used only as an independent floating-point cross-check.
 
-## Larger exact run
+## Larger exact run and performance boundary
 
-A 32 × 32 tridiagonal matrix was isolated into 32 certificate cells, and its certificate passed the exact verifier. Larger performance remains unbenchmarked. Rational numerator/denominator growth can become expensive, so this project makes no large-matrix speed claim.
+A 32 × 32 tridiagonal matrix was isolated into 32 certificate cells, and its certificate passed the exact verifier. A 200 × 200 exact-rational stress attempt exceeded the available execution window; no result or performance claim is made for that size. Rational numerator/denominator growth can become expensive, so larger-scale performance remains unbenchmarked.
 
 ## Known boundary
 
